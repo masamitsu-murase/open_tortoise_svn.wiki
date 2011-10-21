@@ -37,7 +37,7 @@ Please open setting dialog and set options.
 
 h3. For Developers
 
-If you modify your HTML source and add @rel@ attribute to open TortoiseSVN Log or Blame view as follows.
+If you modify your HTML source and add @rel@ attribute, you can tell to this add-on to open TortoiseSVN Log or Blame view as follows.
 You can use @data-tsvn-info@ on HTML5 instead of @rel@ attribute.
 
 * To open TortoiseSVN Log view
