@@ -14,6 +14,8 @@ For example, you can set as follows:
 * TortoiseSVN repository browser is opened when you click *.html file,
 * TortoiseSVN blame viewer is opened when you click *.c file.
 
+Bug fix.
+TortoiseSVN is opened when you click one of the descendants of an anchor tag, such as @img@ tag in @<a href="http://path_to_svn/dir"><img src="image.png" /></a>@.
 
 h2. How to use
 
@@ -81,4 +83,6 @@ h2. Changelog
 ## You can set the default action.
 ## You can set the action of each extension.
 ## TortoiseSVN menus are shown in context menu.
-
+* 0.1.1
+  Bug fix.
+  TortoiseSVN is opened when you click one of the descendants of an anchor tag.
