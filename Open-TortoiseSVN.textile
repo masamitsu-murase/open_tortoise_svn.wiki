@@ -5,7 +5,11 @@ h2. Overview
 * This Firefox Addon enables you to open TortoiseSVN directly when you click the link to the registered URLs.
 * If the link has some specific attributes, this addon opens TortoiseSVN Repository Browser, Log Viewer or Blame Viewer.
 
-h2. New features of version 0.1.2
+h2. New features of version 0.1.2 and 0.1.5
+
+Support "peg revision".
+This addon can open the revision specified by "p" parameter.
+For example, if you click "http://repository/file.cpp?p=1234", @file.cpp@ of the revision 1234 is opened in TortoiseSVN repository browser or log viewer.
 
 You can select a default TortoiseSVN action: "Open repository browser", "Open log viewer", "Open blame viewer" or "Open in Firefox".
 
