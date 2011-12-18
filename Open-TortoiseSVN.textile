@@ -90,3 +90,5 @@ h2. Changelog
 * 0.1.1, 0.1.2
   Bug fix.
   TortoiseSVN is opened when you click one of the descendants of an anchor tag.
+* 0.1.5
+  Support peg revision parameter.
