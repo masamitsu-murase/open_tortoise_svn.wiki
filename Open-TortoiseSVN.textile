@@ -1,11 +1,15 @@
 h1. Open TortoiseSVN (Firefox add-on)
 
 h2. Overview
-
-* This Firefox Addon enables you to open TortoiseSVN directly when you click the link to the registered URLs.
-* If the link has some specific attributes, this addon opens TortoiseSVN Repository Browser, Log Viewer or Blame Viewer.
+* This extension enables you to open a file directly in [TortoiseSVN](http://tortoisesvn.tigris.org/) instead of in the browser.  
+When you click on a link to one of the registered URLs, TortoiseSVN Repository Browser will open.
+* This extension also displays some contextual menus to open TortoiseSVN Repository Browser, Log Viewer and Blame Viewer when right clicking on a URL.
 
 h2. New features
+
+h3. New features of version 2.3.0
+
+Support WebExtensions.
 
 h3. New features of version 0.1.7
 
